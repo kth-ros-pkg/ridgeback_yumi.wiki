@@ -7,7 +7,7 @@ Make sure that you have read and run the Installation tutorials of the [yumi](ht
 
 ```
 cd $RIDGEBACK_WS/src
-https://github.com/YoshuaNava/ridgeback_yumi.git
+git clone https://github.com/YoshuaNava/ridgeback_yumi.git
 cd $RIDGEBACK_WS/
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
@@ -22,7 +22,7 @@ cd $RIDGEBACK_WS
 rm -rf build/ devel/
 cd src/
 rm -rf ridgeback_yumi
-https://github.com/YoshuaNava/ridgeback_yumi.git
+git clone https://github.com/YoshuaNava/ridgeback_yumi.git
 cd $RIDGEBACK_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
