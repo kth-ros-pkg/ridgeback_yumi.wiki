@@ -6,9 +6,9 @@ Make sure that you have read and run the Installation tutorials of the [yumi](ht
 # Clone and build the ridgeback_yumi ROS package
 
 ```
-cd $YUMI_WS/src
+cd $RIDGEBACK_WS/src
 https://github.com/YoshuaNava/ridgeback_yumi.git
-cd $YUMI_WS/
+cd $RIDGEBACK_WS/
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
 
@@ -18,11 +18,11 @@ catkin_make -DCMAKE_BUILD_TYPE=Release
 Warning: this will erase any changes you have made to the original ridgeback_yumi package. Hence, save any changes made to the repo before running the commands shown below.
 
 ```
-cd $YUMI_WS
+cd $RIDGEBACK_WS
 rm -rf build/ devel/
 cd src/
 rm -rf ridgeback_yumi
 https://github.com/YoshuaNava/ridgeback_yumi.git
-cd $YUMI_WS
+cd $RIDGEBACK_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
