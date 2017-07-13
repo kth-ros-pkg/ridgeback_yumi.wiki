@@ -1,3 +1,28 @@
+# Important
+
+Make sure that you have read and run the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/YoshuaNava/ridgeback) ROS packages.
+
+
+# Clone and build the ridgeback_yumi ROS package
+
 ```
-sudo apt-get install ros-kinetic-interactive-marker-twist-server ros-kinetic-robot-localization
+cd $YUMI_WS/src
+https://github.com/YoshuaNava/ridgeback_yumi.git
+cd $YUMI_WS/
+catkin_make -DCMAKE_BUILD_TYPE=Release
+```
+
+
+# Checkout recent changes in the ridgeback_yumi package:
+
+Warning: this will erase any changes you have made to the original ridgeback_yumi package. Hence, save any changes made to the repo before running the commands shown below.
+
+```
+cd $YUMI_WS
+rm -rf build/ devel/
+cd src/
+rm -rf ridgeback_yumi
+https://github.com/YoshuaNava/ridgeback_yumi.git
+cd $YUMI_WS
+catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
