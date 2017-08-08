@@ -11,7 +11,7 @@ For reference on how to setup each of these robots seperately, check the wikis t
 
 ## Accessories
 
-At this moment, the ridgeback_yumi robot that we have at Lab 704 has the following accessories on top of it:
+At this moment, the ridgeback_yumi that we have at Lab 704 has the following accessories on top of it:
 
 1. [TP-LINK TL-WR941ND 450 Mbps Wireless N Router](http://www.tp-link.com/us/products/details/TL-WR941ND.html) WiFi router.
 2. [Maxxtro Power Outlet Strip](https://www.elfa.se/en/outlet-strip-switch-9xf-cee-cee-maxxtro-kf-gb-s03-6k-w1/p/14336802?q=outlet+strip&page=48&origPos=48&origPageSize=25&simi=97.57), with power switch, 1.5m cable, and 9xF (CEE 7/3) outlets. Electrical plug modified to American so that it can fit into the Ridgeback inverter.
