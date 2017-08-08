@@ -96,7 +96,7 @@ Click **"Network Configuration"** from the option menu if you wish to change the
 To set up the ROS drivers, make sure to follow the instructions presented in [Installation](https://github.com/YoshuaNava/ridgeback_yumi/wiki/Installation).
 
 
-To visualize real time sensor readings, open the file ```etherdaq_ros/launch/demo.launch``` (see [here](https://github.com/kth-ros-pkg/etherdaq_ros/blob/master/launch/demo.launch)), and modify the line ```args="--address 192.168.100.12 --rate 1000 --filter 4"``` with the IP address of your sensor (192.168.125.3 or 192.168.125.4 for ridgeback_yumi). Then, launch the Ethernet interface node:
+To visualize real time sensor readings, open the file ```etherdaq_ros/launch/demo.launch``` (see [here](https://github.com/kth-ros-pkg/etherdaq_ros/blob/master/launch/demo.launch)), and modify the line ```args="--address 192.168.100.12 --rate 1000 --filter 4"``` by replacing ```192.168.100.12``` with the IP address of your sensor (192.168.125.3 or 192.168.125.4 for ridgeback_yumi). Then, launch the Ethernet interface node:
 
 ```
 roslaunch optoforce_etherdaq_driver demo.launch
