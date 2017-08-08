@@ -1,6 +1,6 @@
 # Important
 
-Make sure that you have read and run the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/YoshuaNava/ridgeback) ROS packages.
+Make sure that you have gone through the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/YoshuaNava/ridgeback) ROS packages before attempting to build this package.
 
 
 # Clone and build the ridgeback_yumi ROS package and other dependencies
