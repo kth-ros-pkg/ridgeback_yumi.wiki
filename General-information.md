@@ -38,7 +38,7 @@ The WiFi router is configured in the following way:
   * 22 from 192.168.125.2
 
 
-Also, it is highly advisable to add the following host names to the file ```/etc/hosts```:
+Also, it is strongly recommended to add the following host names to the file ```/etc/hosts```:
 
 ```
 
