@@ -3,10 +3,13 @@
 Make sure that you have read and run the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/YoshuaNava/ridgeback) ROS packages.
 
 
-# Clone and build the ridgeback_yumi ROS package
+# Clone and build the ridgeback_yumi ROS package and other dependencies
 
 ```
 cd $RIDGEBACK_WS/src
+git clone https://github.com/kth-ros-pkg/optoforce.git
+git clone https://github.com/kth-ros-pkg/optoforce_ros.git
+git clone https://github.com/kth-ros-pkg/etherdaq_ros.git
 git clone https://github.com/YoshuaNava/ridgeback_yumi.git
 cd $RIDGEBACK_WS/
 catkin_make -DCMAKE_BUILD_TYPE=Release
