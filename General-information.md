@@ -67,13 +67,13 @@ Also, it is strongly recommended to add the following host names to the file ```
   - **4**: [Optoforce sensors Frequenty Asked Questions (FAQ)](https://github.com/YoshuaNava/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/FAQ%202.4%20.pdf)
 
 ### Browser access
-Each force sensor is configured by default to host a web server, through which you can set its parameters, and visualize force/torque measurements in real time. By default, each sensor has  '192.168.1.1' as its IP address, but this can be changed using the web server interface.
+Each force sensor is configured by default to host a web server, through which you can set its parameters, and visualize force/torque measurements in real time.
 
 
 To use this interface, first connect the Optoforce sensor to the Ethernet converter, and then connect the converter to your PC with an Ethernet cable. Then, open the following address in a web browser:
 
 ```
-http://192.168.125.3		# Or the respective address of your sensor, if you have changed it
+http://192.168.125.3		# Or the respective address of your sensor
 ``` 
 
 You should visualize the Optoforce sensor main page:
