@@ -107,6 +107,9 @@ Click **"Network Configuration"** from the option menu if you wish to change the
 
 To set up the ROS drivers, make sure to follow the instructions presented in [Installation](https://github.com/YoshuaNava/ridgeback_yumi/wiki/Installation).
 
+We have tested the Ethernet interface of the sensors thoroughly, which you can test using the original ROS nodes, or our custom nodes for the current robot configuration.
+
+#### Vanilla Optoforce sensors support
 
 To visualize real time sensor readings, open the file ```etherdaq_ros/launch/demo.launch``` (see [here](https://github.com/kth-ros-pkg/etherdaq_ros/blob/master/launch/demo.launch)), and modify the line ```args="--address 192.168.100.12 --rate 1000 --filter 4"``` by replacing 192.168.100.12 with the IP address of your sensor (for ridgeback_yumi: left sensor = ```192.168.125.3``` & right sensor = ```192.168.125.4```). 
 
@@ -116,3 +119,30 @@ Then, launch the Ethernet interface node:
 ```
 roslaunch optoforce_etherdaq_driver demo.launch
 ```
+
+#### Custom Optoforce sensors support for ridgeback_yumi
+
+Our custom nodes are able to start a communication with each of the Optoforce sensors mounted on ridgeback_yumi, and publish sensor data.
+
+
+If you want to run the node for the left arm sensor, run:
+
+```
+roslaunch ridgeback_yumi_optodaq left_arm.launch
+```
+
+If you want to run the node for the right arm sensor, run:
+
+```
+roslaunch ridgeback_yumi_optodaq right_arm.launch
+```
+
+If you want to run the nodes for both arms:
+
+
+```
+roslaunch ridgeback_yumi_optodaq both_arms.launch
+```
+
+
+**Note**: if you want to change the parameters of each sensor (sampling rate, filter frequency, frame_id), you can do this by editing the launch files mentioned above.
