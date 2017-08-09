@@ -145,4 +145,4 @@ roslaunch ridgeback_yumi_optodaq both_arms.launch
 ```
 
 
-**Note**: if you want to change the parameters of each sensor (sampling rate, filter frequency, frame_id), you can do this by editing the launch files mentioned above.
+**Note**: if you want to change the parameters of each sensor (sampling rate, filter frequency, frame_id and bias_cancellation), you can do this by editing the launch files mentioned above.
