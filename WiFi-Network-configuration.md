@@ -14,7 +14,7 @@ The WiFi router is configured in the following way:
   * Optoforce left-hand sensor: 192.168.125.3
   * Optoforce right-hand sensor: 192.168.125.4
   * Router: 192.168.125.5 (address for accessing web utility for network setup)
-  * Intel NUC Ethernet interface: 192.168.125.6
+  * Intel NUC (Ethernet): 192.168.125.6
 * **WAN**: enabled. (this means you would have access to the internet if you connect a cable)
 * **Port forwarding**
   * 11311 from 192.168.125.2
