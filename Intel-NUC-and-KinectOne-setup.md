@@ -1,0 +1,72 @@
+## Intel NUC
+
+### Software installed
+
+* XUbuntu 16.04.1
+* username: yumimobile
+* password: yumimobile
+* ROS Kinetic Kame Desktop Full
+* Three partitions: /, /home and /swap
+* Utilities: htop, [Sublime text 3](http://www.omgubuntu.co.uk/2017/05/how-to-install-sublime-text-ubuntu-linux), 
+* Libraries: OpenCV 2.4
+
+```
+sudo apt-get install htop \
+                     libopencv-dev \
+                     python-opencv \
+                     python-pip
+```
+
+
+## Kinect One
+
+### Dependencies
+
+```
+sudo apt-get install beignet-dev \
+                     build-essential \
+                     cmake \
+                     libusb-1.0-0-dev \
+                     libturbojpeg \
+                     libjpeg-turbo8-dev \
+                     pkg-config 
+```
+
+
+
+### Create the KinectOne ROS Workspace
+
+```
+mkdir -p kinectOne_depends_ws/src
+cd kinectOne_depends_ws/src
+catkin_init_workspace
+cd ..
+catkin_make
+echo "export KINECTONE_WS='$(pwd)'" >> ~/.bashrc
+bash
+```
+
+
+
+### Clone and build libfreenect2
+
+```
+bash
+cd $KINECTONE_WS/src
+git clone https://github.com/OpenKinect/libfreenect2.git
+cd libfreenect2
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=$KINECTONE_WS/src/freenect2
+make -j4
+sudo make install
+```
+
+### Clone and build iai_kinect2
+
+```
+bash
+cd $KINECTONE_WS/src
+git clone https://github.com/code-iai/iai_kinect2.git
+cd ..
+catkin_make -DCMAKE_BUILD_TYPE=Release
+```
