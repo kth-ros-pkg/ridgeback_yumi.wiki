@@ -68,7 +68,7 @@ cd $KINECTONE_WS/src
 git clone https://github.com/OpenKinect/libfreenect2.git
 cd libfreenect2
 mkdir build && cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=$KINECTONE_WS/src/freenect2
+cmake .. -DCMAKE_INSTALL_PREFIX=$KINECTONE_WS/src/freenect2 -DENABLE_CXX11=ON
 make -j4
 sudo make install
 ```
