@@ -21,7 +21,7 @@ The WiFi router is configured in the following way:
   * 22 from 192.168.125.2
 
 
-Also, it is strongly recommended to add the following host names to the file ```/etc/hosts``` of both the Clearpath Ridgeback, and the computer from which you'll remotely control ridgeback_yumi:
+Also, it is strongly recommended to add the following host names to the file ```/etc/hosts``` of the Clearpath Ridgeback, the Intel NUC, and the computer from which you'll remotely control ridgeback_yumi:
 
 ```
 192.168.125.5		router-robots
