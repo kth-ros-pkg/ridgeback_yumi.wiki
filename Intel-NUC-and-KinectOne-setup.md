@@ -14,10 +14,10 @@
 * Utilities: htop, [Sublime text 3](http://www.omgubuntu.co.uk/2017/05/how-to-install-sublime-text-ubuntu-linux), 
 * Libraries: OpenCV 2.4, libfreenect2, iai_kinect2
 
+### Install utilities
+
 ```
 sudo apt-get install htop \
-                     libopencv-dev \
-                     python-opencv \
                      python-pip
 ```
 
@@ -31,11 +31,13 @@ sudo apt-get install beignet \
                      beignet-dev \
                      build-essential \
                      cmake \
-                     libusb-1.0-0-dev \
+                     libopencv-dev \
                      libturbojpeg \
+                     libusb-1.0-0-dev \
                      libjpeg-turbo8-dev \
                      opencl-headers \
-                     pkg-config 
+                     pkg-config \
+                     python-opencv
 ```
 
 
