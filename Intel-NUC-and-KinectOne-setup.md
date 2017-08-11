@@ -54,6 +54,7 @@ catkin_init_workspace
 cd ..
 catkin_make
 echo "export KINECTONE_WS='$(pwd)'" >> ~/.bashrc
+echo "source $(pwd)/devel/setup.bash" >> ~/.bashrc
 bash
 ```
 
