@@ -31,5 +31,6 @@ Also, it is strongly recommended to add the following host names to the file ```
 192.168.125.2		CPR-R100-0025
 192.168.125.3		OPTODAQ-LEFT
 192.168.125.4		OPTODAQ-RIGHT
+192.168.125.6           intel-NUC
 ```
 
