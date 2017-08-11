@@ -23,12 +23,14 @@ sudo apt-get install htop \
 ### Dependencies
 
 ```
-sudo apt-get install beignet-dev \
+sudo apt-get install beignet \
+                     beignet-dev \
                      build-essential \
                      cmake \
                      libusb-1.0-0-dev \
                      libturbojpeg \
                      libjpeg-turbo8-dev \
+                     opencl-headers \
                      pkg-config 
 ```
 
