@@ -3,12 +3,16 @@
 ### Software installed
 
 * XUbuntu 16.04.1
-* username: yumimobile
-* password: yumimobile
+* Credentials
+  * username: yumimobile
+  * password: yumimobile
 * ROS Kinetic Kame Desktop Full
-* Three partitions: /, /home and /swap
+* Partitions: 
+  * / 
+  * /home
+  * /swap
 * Utilities: htop, [Sublime text 3](http://www.omgubuntu.co.uk/2017/05/how-to-install-sublime-text-ubuntu-linux), 
-* Libraries: OpenCV 2.4
+* Libraries: OpenCV 2.4, libfreenect2, iai_kinect2
 
 ```
 sudo apt-get install htop \
