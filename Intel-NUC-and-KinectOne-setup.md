@@ -67,6 +67,13 @@ sudo make install
 bash
 cd $KINECTONE_WS/src
 git clone https://github.com/code-iai/iai_kinect2.git
-cd ..
+sed -i '28 i add_definitions( -fexceptions )' iai_kinect2/kinect2_registration/CMakeLists.txt
+```
+
+Then, open the file iai_kinect/kinect2_bridge/CMakeLists.txt with a text editor, and replace line 22, ```find_package(freenect2 REQUIRED HINTS "$ENV{HOME}freenect2")```, with```find_package(freenect2 REQUIRED HINTS "$ENV{KINECTONE_WS}/src/freenect2")```
+
+
+```
+cd $KINECTONE_WS/src
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
