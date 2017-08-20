@@ -92,6 +92,8 @@ sudo make install
 
 ### Clone and build iai_kinect2
 
+Run these commands to clone the iai_kinect2 package:
+
 ```
 bash
 cd $KINECTONE_WS/src
@@ -101,6 +103,8 @@ sed -i '28 i add_definitions( -fexceptions )' iai_kinect2/kinect2_registration/C
 
 Then, open the file iai_kinect/kinect2_bridge/CMakeLists.txt with a text editor, and replace line 22, ```find_package(freenect2 REQUIRED HINTS "$ENV{HOME}freenect2")```, with```find_package(freenect2 REQUIRED HINTS "$ENV{KINECTONE_WS}/src/freenect2")```
 
+
+Finally, run the following commands:
 
 ```
 cd $KINECTONE_WS/src
