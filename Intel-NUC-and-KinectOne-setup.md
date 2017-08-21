@@ -76,7 +76,7 @@ cd libfreenect2
 Before plugging in the Kinect, set up the udev rules for device access: 
 
 ```
-sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/
+sudo cp platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/
 ```
 
 Then build:
@@ -107,6 +107,6 @@ Then, open the file iai_kinect/kinect2_bridge/CMakeLists.txt with a text editor,
 Finally, run the following commands:
 
 ```
-cd $KINECTONE_WS/src
+cd $KINECTONE_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
