@@ -3,6 +3,6 @@
 Run the following command in a terminal:
 
 ```
-roslaunch ridgeback_yumi_description export_urdf
+roslaunch ridgeback_yumi_description export_urdf.launch
 ```
 
