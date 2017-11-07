@@ -5,6 +5,7 @@ Make sure that you have gone through the Installation tutorials of the [yumi](ht
 IMPORTANT: for running this package you will need to add a few dependencies, and check out the YuMi branch optodaq_sensors. For doing this, immediately after [cloning the YuMi dependencies](https://github.com/kth-ros-pkg/yumi/wiki/Installation#clone-the-yumi-ros-packages), you should run the commands:
 
 ```
+cd $YUMI_WS/src/yumi
 git checkout origin/optodaq_sensors
 cd $YUMI_WS/src
 git clone https://github.com/kth-ros-pkg/optoforce.git
