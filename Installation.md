@@ -12,6 +12,8 @@ git clone https://github.com/kth-ros-pkg/optoforce.git
 git clone https://github.com/kth-ros-pkg/optoforce_ros.git
 git clone https://github.com/kth-ros-pkg/etherdaq_ros.git
 git clone https://github.com/YoshuaNava/force_torque_tools.git
+cd $YUMI_WS/
+catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
 
 # Clone and build the ridgeback_yumi ROS package and other dependencies
