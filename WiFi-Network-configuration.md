@@ -1,4 +1,4 @@
-
+## WiFi setup summary
 The WiFi router is configured in the following way:
 
 * **Firmware version**: 3.16.9 Build 150312 Rel.59597n
@@ -20,8 +20,9 @@ The WiFi router is configured in the following way:
   * 11311 from 192.168.125.2
   * 22 from 192.168.125.2
 
+## Host names
 
-Also, it is strongly recommended to add the following host names to the file ```/etc/hosts``` of the Clearpath Ridgeback, the Intel NUC, and the computer from which you'll remotely control ridgeback_yumi:
+It is strongly recommended to add the following **host names** to the file ```/etc/hosts``` of the Clearpath Ridgeback, the Intel NUC, and the computer from which you'll remotely control ridgeback_yumi:
 
 ```
 192.168.125.5		router-robots
@@ -33,4 +34,27 @@ Also, it is strongly recommended to add the following host names to the file ```
 192.168.125.4		OPTODAQ-RIGHT
 192.168.125.6           intel-NUC
 ```
+
+
+## Time synchronization
+If you plan to control the ridgeback_yumi from a remote PC, as well as receive sensor information, it's highly recommended to synchronize the Ridgeback and Intel NUC clocks with that of the remote PC. This will prevent any time inconsistencies in the sensor messages present in the network.
+
+Our tool of choice for doing this is **chrony**. First, you should install it by running:
+
+```
+sudo apt-get install chrony
+```
+
+Then, you should set it up so that chrony queries the remote PC time (192.168.125.50), and starts to _slowly_ get the time in-sync:
+
+```
+server 192.168.125.50 minpoll 0 maxpoll 5 maxdelay .05
+```
+
+Finally, you should make sure that the timezones between the remote PC and the Ridgeback/NUC are consistent. This can be done by running the command ```date``` in each host. If they're not the same, you can change them using the command ```timedatectl```, as follows:
+
+```
+sudo timedatectl set-timezone CET     ## This command changes timezone to Central European Time
+```
+
 
