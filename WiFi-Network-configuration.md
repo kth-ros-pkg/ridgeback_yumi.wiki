@@ -45,13 +45,13 @@ Our tool of choice for doing this is **chrony**. First, you should install it by
 sudo apt-get install chrony
 ```
 
-Then, you should set it up so that chrony queries the remote PC time (192.168.125.50), and starts to _slowly_ get the time in-sync:
+Then, you should set it up so that chrony queries the remote PC time (192.168.125.50), and starts to _slowly_ get the time in-sync. In order to do that, just open the file ```/etc/chrony/chrony.conf```, comment the existing lines that start by "server", and add this one:
 
 ```
 server 192.168.125.50 minpoll 0 maxpoll 5 maxdelay .05
 ```
 
-Finally, you should make sure that the timezones between the remote PC and the Ridgeback/NUC are consistent. This can be done by running the command ```date``` in each host. If they're not the same, you can change them using the command ```timedatectl```, as follows:
+Finally, you should make sure that the timezones between the remote PC and the Ridgeback/NUC/Jetson are consistent. This can be done by running the command ```date``` in each host. If they're not the same, you can change them using the command ```timedatectl```, as follows:
 
 ```
 sudo timedatectl set-timezone CET     ## This command changes timezone to Central European Time
