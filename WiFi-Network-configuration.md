@@ -25,6 +25,7 @@ The WiFi router is configured in the following way:
 It is strongly recommended to add the following **host names** to the file ```/etc/hosts``` of the Clearpath Ridgeback, the Intel NUC, and the computer from which you'll remotely control ridgeback_yumi:
 
 ```
+# Basic ridgeback_yumi setup for NUC/TX1:
 192.168.125.5		router-robots
 192.168.125.50		ubuntuPC
 192.168.125.1		yumi-robot
@@ -33,6 +34,12 @@ It is strongly recommended to add the following **host names** to the file ```/e
 192.168.125.3		OPTODAQ-LEFT
 192.168.125.4		OPTODAQ-RIGHT
 192.168.125.6           intel-NUC
+192.168.125.7           jetson-TX1
+192.168.125.201         yumi-grippercamera-r
+192.168.125.202         yumi-grippercamera-l
+
+# For using the spinning lidar we have mounted on top of YuMi:
+192.168.0.10            spinning-hokuyo
 ```
 
 
