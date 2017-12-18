@@ -1,5 +1,3 @@
-## Intel NUC
-
 ### Software installed
 
 * XUbuntu 16.04.1
