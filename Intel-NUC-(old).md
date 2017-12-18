@@ -11,7 +11,7 @@
   * /swap
 * Network settings:
   * WiFi: connects to eduroam. DHCP enabled.
-  * Ethernet: static IP 192.168.125.6. Goes into the TP-LINK router.
+  * Ethernet: static IP 192.168.125.6.
 * Utilities: 
   * htop
   * [Sublime text 3](http://www.omgubuntu.co.uk/2017/05/how-to-install-sublime-text-ubuntu-linux)
