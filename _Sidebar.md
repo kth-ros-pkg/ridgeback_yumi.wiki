@@ -18,6 +18,8 @@
 
 [[NVIDIA Jetson TX1]]
 
+[[Spinning 2D LIDAR]]
+
 [[Intel NUC (old)]]
 
 # Further information
