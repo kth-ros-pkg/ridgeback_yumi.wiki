@@ -16,6 +16,7 @@ We currently have an NVIDIA Jetson TX1 Development kit on our ridgeback_yumi. In
   * baobab
   * gparted
   * htop
+  * nano
   * openssh-server 
   * trash-cli
 * Libraries: OpenCV 3.1
@@ -26,6 +27,7 @@ We currently have an NVIDIA Jetson TX1 Development kit on our ridgeback_yumi. In
 sudo apt-get install baobab \
                      gparted \
                      htop \
+                     nano \
                      openssh-server \
                      python-pip \
                      trash-cli
