@@ -19,5 +19,8 @@ At this moment, the ridgeback_yumi that we have at Lab 704 has the following acc
 4. **2 x** [Optoforce Ethernet converter](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/Optoforce%206-axis%20sensor/optoforce-ethernetv2-7.0.pdf)
 5. [ABB FlexPendant](http://developercenter.robotstudio.com/BlobProxy/manuals/IRC5FlexPendantOpManual/doc27.html) for YuMi
 6. [Kinect for Xbox One](http://www.xbox.com/en-US/xbox-one/accessories/kinect)
-7. [Intel NUC5i7RYH](https://www.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
+7. [NVIDIA Jetson TX1 Development Kit](https://elinux.org/Jetson_TX1)
+
+Previous components:
+[Intel NUC5i7RYH](https://www.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
 
