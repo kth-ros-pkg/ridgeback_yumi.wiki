@@ -13,17 +13,22 @@
   * WiFi: connects to eduroam. DHCP enabled.
   * Ethernet: static IP 192.168.125.7. Goes into the TP-LINK router.
 * Utilities: 
+  * baobab
+  * gparted
   * htop
-  * [Sublime text 3](http://www.omgubuntu.co.uk/2017/05/how-to-install-sublime-text-ubuntu-linux)
   * openssh-server 
+  * trash-cli
 * Libraries: OpenCV 3.1
 
 ### Install utilities
 
 ```
-sudo apt-get install htop \
+sudo apt-get install baobab \
+                     gparted \
+                     htop \
                      openssh-server \
-                     python-pip
+                     python-pip \
+                     trash-cli
 ```
 
 
