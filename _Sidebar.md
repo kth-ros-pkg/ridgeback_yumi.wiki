@@ -4,7 +4,7 @@
 # Setup
 [[Installation]]
 
-[[WiFi network]]
+[[Network setup]]
 
 # ROS nodes
 [[Simulator]]
