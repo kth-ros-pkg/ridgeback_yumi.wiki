@@ -42,6 +42,27 @@ It is strongly recommended to add the following **host names** to the file ```/e
 192.168.0.10            spinning-hokuyo
 ```
 
+## ROS master setup
+
+To be able to connect to the ROS master running on Ridgeback, paste the following lines in the ```~/.bashrc``` file of your PC, Ridgeback, and on every host running ROS (Intel NUCs, NVIDIA Jetsons, etc):
+
+```
+export ROS_MASTER_URI=http://cpr-ridgeback:11311           # Your robot’s hostname
+export ROS_IP=__.__.__.__           # Your computer’s wireless IP address
+```
+
+The parameter ROS_IP should be set to your compute wireless IP address. For example, if your IP address is ```192.168.125.50``` you would need to paste:
+
+```
+export ROS_MASTER_URI=http://cpr-ridgeback:11311
+export ROS_IP=192.168.125.50
+```
+
+
+Once you believe everything is set up correctly, try running ```rostopic list```, which will verify that your machine can see the robot’s ROS master, and ```rostopic echo /mcu/status```, which will verify that the robot PC can see your machine in order to stream topics to it.
+
+
+
 
 ## Time synchronization
 If you plan to control the ridgeback_yumi from a remote PC, as well as receive sensor information, it's highly recommended to synchronize the Ridgeback and Intel NUC clocks with that of the remote PC. This will prevent any time inconsistencies in the sensor messages present in the network.
