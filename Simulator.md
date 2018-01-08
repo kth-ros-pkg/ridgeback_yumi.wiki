@@ -1,6 +1,6 @@
 ## IMPORTANT
 
-If you only want to run the simulator in your PC, you don't need to set up the ```ROS_IP``` and ```ROS_MASTER_URI``` environment variables as presented in [Getting started](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started).
+If you only want to run the simulator in your PC, you don't need to set up the ```ROS_IP``` and ```ROS_MASTER_URI``` environment variables as presented in [Getting started](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started).
 
 
 ## Gazebo
