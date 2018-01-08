@@ -1,13 +1,13 @@
 # Important
 
-Make sure that you have gone through the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/YoshuaNava/ridgeback) ROS packages before attempting to build this package.
+Make sure that you have gone through the Installation tutorials of the [yumi](https://github.com/kth-ros-pkg/yumi) and [ridgeback](https://github.com/kth-ros-pkg/ridgeback) ROS packages before attempting to build this package.
 
 
 # Clone and build the ridgeback_yumi ROS package and other dependencies
 
 ```
 cd $RIDGEBACK_WS/src
-git clone https://github.com/YoshuaNava/ridgeback_yumi.git
+git clone https://github.com/kth-ros-pkg/ridgeback_yumi.git
 cd $RIDGEBACK_WS/
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
@@ -22,7 +22,7 @@ cd $RIDGEBACK_WS
 rm -rf build/ devel/
 cd src/
 rm -rf ridgeback_yumi
-git clone https://github.com/YoshuaNava/ridgeback_yumi.git
+git clone https://github.com/kth-ros-pkg/ridgeback_yumi.git
 cd $RIDGEBACK_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
