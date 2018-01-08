@@ -1,9 +1,9 @@
 ## Documentation
 
-  - **1**: [Manual for General DAQs (Data AcQuisition) with USB, UART or CAN Interfaces](https://github.com/YoshuaNava/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-general-daq-usbcanuart-v1-6.7.pdf)
-  - **2**: [Installation and Operation Manual for Ethernet Converter](https://github.com/YoshuaNava/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-ethernetv2-7.0.pdf)
-  - **3**: [User Guide for the Universal Robots OptoForce Kit](https://github.com/YoshuaNava/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-user-guide-for-ur-v1-8.10.pdf)
-  - **4**: [Optoforce sensors Frequenty Asked Questions (FAQ)](https://github.com/YoshuaNava/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/FAQ%202.4%20.pdf)
+  - **1**: [Manual for General DAQs (Data AcQuisition) with USB, UART or CAN Interfaces](https://github.com/kth-ros-pkg/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-general-daq-usbcanuart-v1-6.7.pdf)
+  - **2**: [Installation and Operation Manual for Ethernet Converter](https://github.com/kth-ros-pkg/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-ethernetv2-7.0.pdf)
+  - **3**: [User Guide for the Universal Robots OptoForce Kit](https://github.com/kth-ros-pkg/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/optoforce-user-guide-for-ur-v1-8.10.pdf)
+  - **4**: [Optoforce sensors Frequenty Asked Questions (FAQ)](https://github.com/kth-ros-pkg/rplfloor7_manuals/raw/master/Optoforce%206-axis%20sensor/FAQ%202.4%20.pdf)
 
 ## Browser access
 Each force sensor is configured by default to host a web server, through which you can set its parameters, and visualize force/torque measurements in real time.
@@ -18,7 +18,7 @@ http://192.168.125.3		# Or the respective address of your sensor
 You should visualize the Optoforce sensor main page:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_mainpage.png" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_mainpage.png" width="480"/>
 </div>
 
 
@@ -28,7 +28,7 @@ Click **"Real-Time"** from the option menu to visualize real time sensor reading
 
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_realtimepage.png" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_realtimepage.png" width="480"/>
 </div>
 
 
@@ -38,13 +38,13 @@ Click **"Real-Time"** from the option menu to visualize real time sensor reading
 Click **"Network Configuration"** from the option menu if you wish to change the default network settings, such as Host name, IP, DHCP, and Subnet Mask.
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_networkconfigpage.png" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/ridgeback_yumi/wiki/images/optoforce_6axis_tutorial/optoforce_6axis_networkconfigpage.png" width="480"/>
 </div>
 
 
 ## ROS drivers
 
-To set up the ROS drivers, make sure to follow the instructions presented in [Installation](https://github.com/YoshuaNava/ridgeback_yumi/wiki/Installation).
+To set up the ROS drivers, make sure to follow the instructions presented in [Installation](https://github.com/kth-ros-pkg/ridgeback_yumi/wiki/Installation).
 
 We have tested the Ethernet interface of the sensors thoroughly, which you can test using the original ROS nodes, or our custom nodes for the current robot configuration.
 
