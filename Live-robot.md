@@ -1,6 +1,6 @@
 ## Network setup (IMPORTANT)
 
-Before going through this section make sure that the network settings of both your PC and Ridgeback have been configured as described in the [Getting started](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started) section of our Clearpath Ridgeback wiki.
+Before going through this section make sure that the network settings of both your PC and Ridgeback have been configured as described in the [Getting started](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started) section of our Clearpath Ridgeback wiki.
 
 
 It is **critical** to set up the ```ROS_IP``` and ```ROS_MASTER_URI``` environment variables before attempting to run the real robot nodes.
