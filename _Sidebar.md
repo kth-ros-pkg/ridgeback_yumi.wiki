@@ -6,6 +6,8 @@
 
 [[Network setup]]
 
+[[Time synchronization]]
+
 # ROS nodes
 [[Simulator]]
 
