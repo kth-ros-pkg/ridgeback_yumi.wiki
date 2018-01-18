@@ -85,4 +85,14 @@ Finally, you should make sure that the timezones between the remote PC and the R
 sudo timedatectl set-timezone CET     ## This command changes timezone to Central European Time
 ```
 
+# Extra settings
+If you have installed ntpdate in your computers, it is recommended that you disable automatic time update, so that time is not changed by surprise during execution. In order to do so, run the following command:
 
+```
+timedatectl set-ntp false
+```
+
+Furthermore, if you want to force a time update without stopping the chrony and ntpd servers, run:
+```
+sudo ntpdate -s <time_reference_host>
+```
