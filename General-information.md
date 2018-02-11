@@ -1,6 +1,6 @@
 ## What is ridgeback_yumi?
 
-ridgeback_yumi is the name given to a robot built at KTH RPL, that attempts to fulfill the role and functions of PR2. It is a modular robot comprised of an ABB YuMi IRB14000 7-DoF dual arm manipulator, and a Clearpath Ridgeback mobile base.
+ridgeback_yumi is the name given to a robot built at KTH RPL, that attempts to fulfill the role and functions of PR2. It is a modular system comprised of an ABB YuMi IRB14000 7-DoF dual arm manipulator, and a Clearpath Ridgeback mobile base.
 
 For reference on how to setup each of these robots seperately, check the wikis that we have prepared for them:
 
