@@ -42,6 +42,11 @@ It is strongly recommended to add the following **host names** to the file ```/e
 192.168.0.10            spinning-hokuyo
 ```
 
+## IP address setup
+YuMi requires that you connect to it from a single, predetermined IP address (192.168.125.50). In order to set that up appropriately, check [YuMi - Network setup](https://github.com/kth-ros-pkg/yumi/wiki/Network-setup)
+
+
+
 ## ROS master setup
 
 To be able to connect to the ROS master running on Ridgeback, paste the following lines in the ```~/.bashrc``` file of your PC, Ridgeback, and on every host running ROS (Intel NUCs, NVIDIA Jetsons, etc):
