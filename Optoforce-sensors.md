@@ -61,26 +61,28 @@ roslaunch optoforce_etherdaq_driver demo.launch
 
 ### Custom Optoforce sensors support for ridgeback_yumi
 
-Our custom nodes are able to start a communication with each of the Optoforce sensors mounted on ridgeback_yumi, and publish sensor data.
+**IMPORTANT**: This is a legacy feature which can be used for testing the Optoforce sensors communication with YuMi in an independent manner. In the latest versions of the yumi package (optodaq_sensors branch) the FT sensors are already integrated in the robot hardware interface.
+
+Our custom nodes are able to establish communication with each of the Optoforce sensors mounted on ridgeback_yumi, and publish sensor data.
 
 
 If you want to run the node for the left arm sensor, run:
 
 ```
-roslaunch ridgeback_yumi_optodaq left_arm.launch
+roslaunch yumi_optodaq left_arm.launch
 ```
 
 If you want to run the node for the right arm sensor, run:
 
 ```
-roslaunch ridgeback_yumi_optodaq right_arm.launch
+roslaunch yumi_optodaq right_arm.launch
 ```
 
 If you want to run the nodes for both arms:
 
 
 ```
-roslaunch ridgeback_yumi_optodaq both_arms.launch
+roslaunch yumi_optodaq both_arms.launch
 ```
 
 
